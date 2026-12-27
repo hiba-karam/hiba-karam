@@ -8,7 +8,7 @@
 
 ## À propos
 
-Étudiante en **3ᵉ année Ingénierie Informatique** à l'EMSI Casablanca. 
+Étudiante en **4ᵉ année Ingénierie Informatique** à l'EMSI Casablanca. 
 Passionnée par l'**Intelligence Artificielle** et le développement **Full-Stack**, je conçois des architectures logicielles robustes intégrant des solutions intelligentes. Reconnue pour ma rigueur et mon leadership technique lors de mes projets d'IA en entreprise (Attijariwafa Bank, M-AUTOMOTIV), je maîtrise la chaîne complète du développement : de la logique système jusqu'à l'intégration de LLMs (Cloud et Locaux) et la sécurisation d'API complexes. 
 
 Je m'investis également activement dans l'innovation technologique et la vie de mon établissement en tant qu'ambassadrice et déléguée.
